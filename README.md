@@ -2,6 +2,8 @@
 
 This project cleans multi-month retail transaction CSV files, loads the result into SQLite, and generates revenue, category, and regional reports using SQL.
 
+**Project completion:** February 2025
+
 ## Features
 
 - Normalizes column names and date formats
