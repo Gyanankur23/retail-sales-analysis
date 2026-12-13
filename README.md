@@ -18,7 +18,7 @@ This project cleans multi-month retail transaction CSV files, loads the result i
 Python 3.11 or newer is recommended.
 
 ```powershell
-python -m venv .venv
+python -m venv .venv 
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
